@@ -1,34 +1,43 @@
-# [PACKAGE_NAME] 
+# ACCESSIBILITY INSPECTOR 
 
-[![Guides](https://img.shields.io/badge/Documentation-packer.radova-0969DA?style=for-the-badge)](https://packer.radova/[PACKAGE_NAME])
-[![Report](https://img.shields.io/badge/Report-Issue-CF222E?style=for-the-badge)](https://github.com/[REPO_TARGET]/tracker/issues)
-[![Forum](https://img.shields.io/badge/Forum-Discussion-2DA44E?style=for-the-badge)](https://github.com/[REPO_TARGET]/tracker/discussions/landing)
+[![Guides](https://img.shields.io/badge/Documentation-packer.radova-0969DA?style=for-the-badge)](https://radova-packs.github.io/accessibility-inspector)
+[![Report](https://img.shields.io/badge/Report-Issue-CF222E?style=for-the-badge)](https://github.com/radova-packs/tracker/issues)
+[![Forum](https://img.shields.io/badge/Forum-Discussion-2DA44E?style=for-the-badge)](https://github.com/radova-packs/tracker/discussion)
 
 **DESCRIPTION**  
 
-[PACKAGE_DESCRIPTOR]
+Inspect your application accessibility tree
 
 
 **OVERVIEW**
 
 | Meta              | Description       |
 |-------------------|-------------------|
-| Architecture      | [ARCH_DATA]       |   
-| Repository        | [REPO_DATA]       |
-| Upstream          | [UPST_DATA]       |   
-| License(s)        | [LICE_DATA]       |   
-| Maintainers       | [MAIN_DATA]       |   
-| Package Size      | [SIZE_DATA]       |   
-| Installed Sise    | [INST_DATA]       |   
-| Last Buid         | [LAST_DATA]       |    
-| Last Updated      | [UPDT_DATA]       |   
-| Signature Date    | [SIGN_DATA]       | 
+| Architecture      | x86_64       |   
+| Repository        | Extra       |
+| Upstream          | https://apps.kde.org/accessibilityinspector/       |   
+| License(s)        | GPL-2.0-or-later, LGPL-2.0-or-later       |   
+| Maintainers       | Al Muhdil Karim       |   
+| Package Size      | 136.7 KB       |   
+| Installed Sise    | 606.6 KB       |   
+| Last Buid         | 2026-11-03 21:59 UTC       |    
+| Last Updated      | 2026-11-05 18:57 UTC       |   
+| Signature Date    | 2026-11-05 18:09 UTC       | 
 
 **DEPENDENCIES**
 
-| Main              | Make                | Optional              | Check               | Required     | 
-|-------------------|---------------------|-----------------------| --------------------| -------------|
-| [DEPS_DATA]       | [MAKE_DATA]         |  [OPTS_DATA]          | [CHECK_DATA]        | [REQS_DATA]  |
+| Main                        | Make                | Optional | Check | Required               |
+|-----------------------------|---------------------|----------|-------|------------------------|
+| glibc                       | extra-cmake-modules | None     | None  | kde-accessibility-meta |
+| kconfigwidgets              |                     |          |       |                        |
+| kcoreaddons                 |                     |          |       |                        |
+| kcrash                      |                     |          |       |                        |
+| kdbusaddons                 |                     |          |       |                        |
+| ki18n                       |                     |          |       |                        |
+| kxmlgui                     |                     |          |       |                        |
+| libqaccessibilityclient-qt6 |                     |          |       |                        |
+| libstdc++                   |                     |          |       |                        |
+| qt6-base                    |                     |          |       |                        |
 
 
 
